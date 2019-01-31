@@ -228,7 +228,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 :pencil2: *Write here your text*
 
 BigOven Recipe API is one of the commercial example that have resembles with functionality of our API, BigOven Recipe API provides third-party websites and products with access to 500,000+ recipes with features like search recipes by ingredient/title, fetch and update grocery list information and, display recipes in detail, including photos and ratings, on website or mobile application.
-BigOven Recipe Api comes under the category of "CRUD Rest API" because ....
+BigOven Recipe API comes under the category of "CRUD Rest API" because they are neither applying hypermedia concepts nor fallowing purely rest principles, so BigOven is not hypertext driven and a truly restful API should be hypertext driven.
 According to BigOven claims that, 3,000+ food bloggers and food-related websites around the world are using their services, for example. 1finecookie.com and 2sistersrecipes.com .
 
 ## Resources allocation
