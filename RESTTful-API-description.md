@@ -54,7 +54,7 @@ Describe the Web API briefly and comment which is the main functionality that it
 
 Justify also why you want to implement this API. Comment why a developer would like to integrate this API into their application. Try to "sell" the API to your potential customers.
 
-A really short version of an overview for the RESTful Web API could be: 
+A really short version of an overview for the RESTful Web API could be:
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] Clients using this service may implement applications similar to [...]“</em>
 
@@ -93,6 +93,8 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: *Write here your description*
 
+Foodpoint Web API offers ability to manage, rate, group and search for food recipes based on various different criteria. Each recipe can contain information about title, category, ingredients or even ethnicity. Recipe can be looked up and rated by anyone. The overall rating will be calculated and can also be accessed using the API. Foodpoint API provides search functionality that support many filters such as ingredients, keywords or ethnicity. The API also provides functionality to add more recipes or create a collection. This API service will be helpful in providing functionalities related to dynamic recipe search and management, which can be integrated into many different applications. Clients can use this service to implement applications that benefit from complex food recipe search, such as dietary control or meal suggestion.
+
 ## Main concepts and relations
 ---
 <details>
@@ -103,13 +105,13 @@ You can get a maximum of <strong>2 points in this section</strong>
 <bloquote>
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users. This section will be used in Deadline 3 to generate the list of resources. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
-A description of the main concepts for the Forum API could be: 
+A description of the main concepts for the Forum API could be:
 
 <em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
 
 Include a diagram which shows easily the relations among concepts.
 
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
+This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it.
 
 
 </bloquote>
@@ -232,8 +234,8 @@ According to BigOven claims that, 3,000+ food bloggers and food-related websites
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
