@@ -184,17 +184,16 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 :pencil2: *Write here your text*
 
-**BBCgoodfood.com**
-BBCgoodFood is a magazine which provides users with suggestions for a healthy lifestyle by offering healthy food recipes along with its nutrition value and cooking techniques. Their website also provides the option for searching for recipes based on ingredients. This client can make use of the Foodpoint API’s search functionality that supports many filters such as ingredients, keywords or ethnicity. They can also utilize the create collection functionality provided by the API to provide dietary control suggestions or Vegan diet suggestions.
 
-**Foodandtravel.com**
-Foodandtravel.com offers custemers with an idea to travel the world and explore different foods offered in different parts of the world. They also offers options for searching recipes from the restaurants in places where people visit. Foodpoint web API offers a unique feature to add and review recipes by the customers who had experienced the food and so this website can also include the recipes along with the user ratings which will be helpful for the new travellers.
+1) A magazine which provides users with suggestions for a healthy lifestyle by offering healthy food recipes can utilize our foodpoint web API to search for suitable food recipes. This client can make use of the Foodpoint API’s search functionality that supports many filters based on ingredients, keywords or ethnicity to search for Food items having good nutrition value along with cooking techniques. They can also utilize the create collection functionality provided by the API to provide dietary control suggestions or Vegan diet suggestions.
 
-**Adore Foods.com**
-Adore foods is a food blog which offers a wide variety of recipes based on seasons and continents. They offer a wide variety of recipes and describe how to make that food in an easy way which is understandable to the users. This client can make use of the service provided by Foodpoint API to make a collection of recipes for each season or can find popular recipes on each continent.
 
-**Eatyourworld.com**
- They share experiences of local food while travelling and where to find them. This website can integrate Foodpoint API to find the recipes for this dishes and also can offer a way to add new recipes along with user rating.
+2) A mobile application which helps users to explore various cuisines offered in different parts of the world. Users can search for recipes from the restaurants where they want to visit. Foodpoint web API offers a unique feature to review recipes by the customers who had experienced the food and so users can include ratings for the food experienced which will be helpful for the new travellers.
+
+3) A food blog which offers a wide variety of recipes based on seasons and continents. They can offer a wide variety of recipes and describe how to make that food in an easy way which is understandable to the users. This client can make use of the service provided by Foodpoint API to make a collection of recipes for each season or can find popular recipes from each continent.
+
+
+4) A social media channel which can integrate Foodpoint API to find the recipes for local dishes made by people along with the photos and preparation method posted by people. Other users can search for the recipes made by people and can filter by area to find already posted food recipes.
 
 
 
@@ -240,7 +239,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 :pencil2: *Write here your text*
 
 BigOven Recipe API is one of the commercial example that have resembles with functionality of our API, BigOven Recipe API provides third-party websites and products with access to 500,000+ recipes with features like search recipes by ingredient/title, fetch and update grocery list information and, display recipes in detail, including photos and ratings, on website or mobile application.
-BigOven Recipe API comes under the category of "CRUD Rest API" because they are neither applying hypermedia concepts nor fallowing purely rest principles, as BigOven is not hypertext driven and a truly restful API should be hypertext driven.
+BigOven Recipe API comes under the category of "CRUD Rest API" because they are neither applying hypermedia concepts nor fallowing purely rest principles.Moreover, BigOven is not hypertext driven and a truly restful API should be hypertext driven.
 According to BigOven claims that, 3,000+ food bloggers and food-related websites around the world are using their services, for example. 1finecookie.com and 2sistersrecipes.com .
 
 ## Resources allocation
