@@ -143,7 +143,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 The API contains a list of recipes and a list of users. Each user can create new recipes, rate a recipe, or create a collection that contain different recipes. Each recipe will contain one or more ingredients, and will specify a title, a category, and an ethnicity. It will also keep a rating which will be in range of 1 to 5. A user has basic information such as name, and has a list of 0 or more collections that has been created. Each collection has one or more recipes. A user will also has a list of recipes that has been created by him or her, which may contain 0 (in case no recipe has been created by this user) or more recipes.
-[[/ uploads/448d6edbd82d4784e9aff04dcbb1c60c/fp_concepts_diagram.png|Concepts and Their Relations]]
+[[/uploads/448d6edbd82d4784e9aff04dcbb1c60c/fp_concepts_diagram.png|Concepts and Their Relations]]
 
 ## API uses
 ---
