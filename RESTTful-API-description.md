@@ -185,7 +185,7 @@ In this section you can get a maximum of <strong>2 points</strong>
 :pencil2: *Write here your text*
 
 
-1) A magazine which provides users with suggestions for a healthy lifestyle by offering healthy food recipes can utilize our foodpoint web API to search forsuitable food recipes. This client can make use of the Foodpoint API’s search functionality that supports many filters such as ingredients, keywords or ethnicity to search for Food items having good nutrition value along with cooking techniques. They can also utilize the create collection functionality provided by the API to provide dietary control suggestions or Vegan diet suggestions.
+1) A magazine which provides users with suggestions for a healthy lifestyle by offering healthy food recipes can utilize our foodpoint web API to search for suitable food recipes. This client can make use of the Foodpoint API’s search functionality that supports many filters based on ingredients, keywords or ethnicity to search for Food items having good nutrition value along with cooking techniques. They can also utilize the create collection functionality provided by the API to provide dietary control suggestions or Vegan diet suggestions.
 
 
 2) A mobile application which helps users to explore various cuisines offered in different parts of the world. Users can search for recipes from the restaurants where they want to visit. Foodpoint web API offers a unique feature to review recipes by the customers who had experienced the food and so users can include ratings for the food experienced which will be helpful for the new travellers.
