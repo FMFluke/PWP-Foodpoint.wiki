@@ -142,7 +142,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
-
+The API contains a list of recipes and a list of users. Each user can create new recipes, rate a recipe, or create a collection that contain different recipes. Each recipe will contain one or more ingredients, and will specify a title, a category, and an ethnicity. It will also keep a rating which will be in range of 1 to 5. A user has basic information such as name, and has a list of 0 or more collections that has been created. Each collection has one or more recipes. A user will also has a list of recipes that has been created by him or her, which may contain 0 (in case no recipe has been created by this user) or more recipes.
 
 
 ## API uses
@@ -191,7 +191,7 @@ BBCgoodFood is a magazine which provides users with suggestions for a healthy li
 Foodandtravel.com offers custemers with an idea to travel the world and explore different foods offered in different parts of the world. They also offers options for searching recipes from the restaurants in places where people visit. Foodpoint web API offers a unique feature to add and review recipes by the customers who had experienced the food and so this website can also include the recipes along with the user ratings which will be helpful for the new travellers.
 
 **Adore Foods.com**
-Adore foods is a food blog which offers a wide variety of recipes based on seasons and continents. They offer a wide variety of recipes and describe how to make that food in an easy way which is understandable to the users. This client can make use of the service provided by Foodpoint API to make a collection of recipes for each season or can find popular recipes on each continent. 
+Adore foods is a food blog which offers a wide variety of recipes based on seasons and continents. They offer a wide variety of recipes and describe how to make that food in an easy way which is understandable to the users. This client can make use of the service provided by Foodpoint API to make a collection of recipes for each season or can find popular recipes on each continent.
 
 **Eatyourworld.com**
  They share experiences of local food while travelling and where to find them. This website can integrate Foodpoint API to find the recipes for this dishes and also can offer a way to add new recipes along with user rating.
