@@ -129,6 +129,24 @@ You can get a maximum of 3 points after completing this section.
 |ethnicity|int|int value, can not be null|recipe is known for belonging to social group or nation  or culture||foreign key belong to table Ethnicity| 
 |category|int|int value, can not be null|shows category of recipe i.e. food group||foreign key belong to table Category table| 
 
+**Collection**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int|integer values, can not be null|this is primary key for Collection table|unique primary key,auto-increment|primary key and foreign key in RecipeCollection table| 
+|name|string|string value with maximum characters 40, can not be null|name of collection||| 
+|userId|int|int value, can not be null|represent collection of user||foreign key from User table| 
+
+**RecipeCollection**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|userId|int|integer values, can not be null|primary key from User table|unique primary key combination of userId and collectionId|| 
+|collectionId|int|int value, can not be null|primary key from Collection table|unique primary key combination of userId and collectionI|| 
+
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
