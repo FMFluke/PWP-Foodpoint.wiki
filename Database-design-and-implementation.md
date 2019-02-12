@@ -143,8 +143,24 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|userId|int|integer values, can not be null|primary key from User table|unique primary key combination of userId and collectionId|| 
-|collectionId|int|int value, can not be null|primary key from Collection table|unique primary key combination of userId and collectionI|| 
+|userId|int|integer values, can not be null|primary key from User table|unique primary key combination of userId and collectionId|foreign key from User table| 
+|collectionId|int|int value, can not be null|primary key from Collection table|unique primary key combination of userId and collectionId|foreign key from Collection table| 
+
+**Category**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int|integer values, can not be null|primary key for this table|unique primary key|foreign key in Recipe table| 
+|name|string|string value with maximum characters 40, can not be null|name of category|||  
+
+**Ethnicity**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int|integer values, can not be null|primary key for this table|unique primary key|foreign key in Recipe table| 
+|name|string|string value with maximum characters 40, can not be null|name of ethnicity|||
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
