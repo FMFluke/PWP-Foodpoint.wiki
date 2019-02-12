@@ -107,6 +107,7 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2: *The table can have the following structure*
+User
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
