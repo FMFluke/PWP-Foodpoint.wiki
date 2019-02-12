@@ -142,8 +142,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
-The API contains a list of recipes and a list of users. Each user can create new recipes, rate a recipe, or create a collection that contain different recipes. Each recipe will contain one or more ingredients, and will specify a title, a category, and an ethnicity. It will also keep a rating which will be in range of 1 to 5. A user has basic information such as name, and has a list of 0 or more collections that has been created. Each collection has one or more recipes. A user will also has a list of recipes that has been created by him or her, which may contain 0 (in case no recipe has been created by this user) or more recipes.
 
+The API contains a list of recipes and a list of users. Each user can create new recipes, rate a recipe, or create a collection that contain different recipes. Each recipe will contain one or more ingredients, and will specify a title, a category, and an ethnicity. It will also keep a rating which will be in range of 1 to 5. A user has basic information such as name, and has a list of 0 or more collections that has been created. Each collection has one or more recipes. A user will also has a list of recipes that has been created by him or her, which may contain 0 (in case no recipe has been created by this user) or more recipes.
+[[/uploads/448d6edbd82d4784e9aff04dcbb1c60c/fp_concepts_diagram.png|Concepts and Their Relations]]
 
 ## API uses
 ---
@@ -238,15 +239,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-BigOven Recipe API is one of the commercial example that have resembles with functionality of our API, BigOven Recipe API provides third-party websites and products with access to 500,000+ recipes with features like search recipes by ingredient/title, fetch and update grocery list information and, display recipes in detail, including photos and ratings, on website or mobile application.
+BigOven Recipe API (http://api2.bigoven.com/web/documentation) is one of the commercial example that have resembles with functionality of our API, BigOven Recipe API provides third-party websites and products with access to 500,000+ recipes with features like search recipes by ingredient/title, fetch and update grocery list information and, display recipes in detail, including photos and ratings, on website or mobile application.
 BigOven Recipe API comes under the category of "CRUD Rest API" because they are neither applying hypermedia concepts nor fallowing purely rest principles.Moreover, BigOven is not hypertext driven and a truly restful API should be hypertext driven.
 According to BigOven claims that, 3,000+ food bloggers and food-related websites around the world are using their services, for example. 1finecookie.com and 2sistersrecipes.com .
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
+|Overview|Sirapop|hours<8|
+|Main concepts and relations|Group work|hours<6 per each|
+|API uses|Clement|hours<8|
+|Related work|Laiq|hours<8|
 ||||
