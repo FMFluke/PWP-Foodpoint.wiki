@@ -107,14 +107,27 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2: *The table can have the following structure*
-User
+
+**User**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|int|integer values|this is primary key for user table|unique primary key,auto-increment|primary key| 
-||||||| 
-||||||| 
+|id|int|integer values, can not be null|this is primary key for user table|unique primary key,auto-increment|primary key and foreign key in Collection table| 
+|name|string|string value with maximum characters 30, can not be null|name of user||| 
+|userName|string|string value with maximum characters 20, can not be null|uniquely identify user|unique|| 
+
+**Recipe**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int|integer values, can not be null|this is primary key for recipe table|unique primary key,auto-increment|primary key,foreign key in RecipeCollection table| 
+|title|string|string value with maximum characters 30, can not be null|title of recipe||| 
+|description|string|string value with maximum characters 200, can not be null|||| 
+|rating|float|float value, can not be null|used to store rating of recipe||| 
+|ethnicity|int|int value, can not be null|recipe is known for belonging to social group or nation  or culture||foreign key belong to table Ethnicity| 
+|category|int|int value, can not be null|shows category of recipe i.e. food group||foreign key belong to table Category table| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
