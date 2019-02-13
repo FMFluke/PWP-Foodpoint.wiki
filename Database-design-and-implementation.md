@@ -165,7 +165,7 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-[[/uploads/448d6edbd82d4784e9aff04dcbb1c60c/fp_ER_diagram|ER Diagram]]
+[[/uploads/448d6edbd82d4784e9aff04dcbb1c60c/fp_ER_diagram.png|ER Diagram]]
 
 ## Database implementation
 ---
