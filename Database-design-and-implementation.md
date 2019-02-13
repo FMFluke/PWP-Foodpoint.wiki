@@ -126,7 +126,7 @@ You can get a maximum of 3 points after completing this section.
 |title|string|string value with maximum characters 30, can not be null|title of recipe||| 
 |description|string|string value with maximum characters 200, can not be null|||| 
 |ingredients|string|string value with maximum characters 200, can not be null|text shows list of ingredients required for this recipe||| 
-|rating|float|float value, can not be null|used to store rating of recipe||| 
+|rating|float|float value between 0 to 5|used to store rating of recipe||| 
 |ethnicity|int|int value, can not be null|recipe is known for belonging to social group or nation  or culture||foreign key belong to table Ethnicity| 
 |category|int|int value, can not be null|shows category of recipe i.e. food group||foreign key belong to table Category table| 
 
