@@ -125,6 +125,7 @@ You can get a maximum of 3 points after completing this section.
 |id|int|integer values, can not be null|this is primary key for recipe table|unique primary key,auto-increment|primary key,foreign key in RecipeCollection table| 
 |title|string|string value with maximum characters 30, can not be null|title of recipe||| 
 |description|string|string value with maximum characters 200, can not be null|||| 
+|ingredients|string|string value with maximum characters 200, can not be null|||| 
 |rating|float|float value, can not be null|used to store rating of recipe||| 
 |ethnicity|int|int value, can not be null|recipe is known for belonging to social group or nation  or culture||foreign key belong to table Ethnicity| 
 |category|int|int value, can not be null|shows category of recipe i.e. food group||foreign key belong to table Category table| 
