@@ -137,7 +137,7 @@ You can get a maximum of 3 points after completing this section.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int|integer values, can not be null|this is primary key for Collection table|unique primary key,auto-increment|primary key and foreign key in RecipeCollection table|
 |name|string|string value with maximum characters 40, can not be null|name of collection|||
-|userId|int|int value, can not be null|represent user than owns this collection||foreign key from User table|
+|userId|int|int value, can not be null|represent user than owns this collection||foreign key from User table, set to Null when user is deleted|
 
 **RecipeCollection**
 
