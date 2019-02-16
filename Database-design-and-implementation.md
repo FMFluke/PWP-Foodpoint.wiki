@@ -306,8 +306,8 @@ In this section you can get a maximum of 2.5 points.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
+|Database design documentation|Clement|hours<6|
+|Database implementation|Sirapop|hours<8|
+|Database testing|Laiq|hours<8|
 ||||
 ||||
