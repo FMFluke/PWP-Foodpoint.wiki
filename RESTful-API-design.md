@@ -126,6 +126,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Category			  |/api/categories/{category}/      |Representation of a category|
 |AllEthnicities 	  |/api/ethnicities/    |List of all ethnicities|
 |Ethnicity   	 	  |/api/ethnicities/{ethnicity}/    |Representation of an ethnicity|
+
 :pencil2: *Draw here your state machine diagram*
 
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/fp_state_diagram.png"></img>
