@@ -115,14 +115,20 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
-
+|  Resource name      |      Resource url                 | Resource description   |
+|:------------------: |:---------------------------------:|:----------------------:|
+|AllUsers			  |/api/users/                        |List of all users       |
+|User			      |/api/users/{user}                  |Representation of a user|
+|CollectionsByUser    |/api/users/{user}/collections      |List of collections of this user|
+|Collection	          |/api/users/{user}/collections/{collection}/|Representation of a collection of recipes by a user|
+|Recipe			      |/api/users/{user}/collections/{collection}/{recipe}/      |Representation of a recipe in collection|
+|AllCategories		  |/api/categories/     |List of all categories|
+|Category			  |/api/categories/{category}/      |Representation of a category|
+|AllEthnicities 	  |/api/ethnicities/    |List of all ethnicities|
+|Ethnicity   	 	  |/api/ethnicities/{ethnicity}/    |Representation of an ethnicity|
 :pencil2: *Draw here your state machine diagram*
 
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/fp_state_diagram.png"></img>
 
 
 ## Uniform interface
@@ -163,11 +169,15 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|AllUsers|Get a list of all users in system|||Add a new user into system||
+|User|Get information of a user|Edit information of a user|||Delete this user|  
+|CollectionsByUser|Get list of collections by a user|||Add a new collection by this user||  
+|Collection|Get information of a collection, which contain a list of recipes|Edit collection's information||Add new recipe into collection|Delete this collection|
+|Recipe|Get information of a recipe|Edit information of this recipe|||Delete this recipe from parent collection|  
+|AllCategories|Get a list of all categories available|||||  
+|Category|Get description of a category|||||  
+|AllEthnicities|Get a list of all ethnicities available|||||  
+|Ethnicity|Get description of an ethnicity|||||  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
@@ -182,7 +192,7 @@ ___
 
 <bloquote>
 <p>Use any of the tools presented in Exercise 2 and 3 (e.g. Apiary) to document the API. Follow the format specified in that exercise also.
-You can take the <a href="https://developer.paypal.com/docs/api/">Paypal REST API</a> or <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> (created by previous year students) as a model. 
+You can take the <a href="https://developer.paypal.com/docs/api/">Paypal REST API</a> or <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> (created by previous year students) as a model.
 
 
 For all resources you must cover:
@@ -190,7 +200,7 @@ For all resources you must cover:
 <li>The possible HTTP methods exposed by this resource</li>
 <li>The headers in the request and responses</li>
 <li>The media type utilized (in the response Content-Type header). If you are utilizing your own media-type you must describe it in the section Own media type implementation.</li>
-<li>If you are using an hypermedia type you must provide the profile utilized, including. 
+<li>If you are using an hypermedia type you must provide the profile utilized, including.
 <ul>
 <li>Link relations. Include methods and format of the requests if they are defined in the media type. Use as much as possible IANA defined relations.</li>
 <li>Semantic descriptors. If you utilize a descriptor used in some other profile (e.g. <a href="http://schema.org/docs/schemas.html">schema.org</a>) provide the link. </li>
@@ -299,8 +309,8 @@ You can get a maximum of 8 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
