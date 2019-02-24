@@ -175,10 +175,10 @@ ___
 |CollectionsByUser|Get list of collections by a user|||Add a new collection by this user||  
 |Collection|Get information of a collection, which contain a list of recipes|Edit collection's information||Add new recipe into collection|Delete this collection|
 |Recipe|Get information of a recipe|Edit information of this recipe|||Delete this recipe from parent collection|  
-|AllCategories|Get a list of all categories available|||||  
-|Category|Get description of a category|||||  
-|AllEthnicities|Get a list of all ethnicities available|||||  
-|Ethnicity|Get description of an ethnicity|||||  
+|AllCategories|Get a list of all categories available|||Add a new category||  
+|Category|Get description of a category|Edit information of category||||  
+|AllEthnicities|Get a list of all ethnicities available|||Add a new ethnicity||  
+|Ethnicity|Get description of an ethnicity|Edit information of ethnicity||||  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
