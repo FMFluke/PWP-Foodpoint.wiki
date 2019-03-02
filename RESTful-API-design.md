@@ -121,7 +121,7 @@ You can get a maximum of 2.5 points after completing this section.
 |User			      |/api/users/{user}                  |Representation of a user|
 |CollectionsByUser    |/api/users/{user}/collections      |List of collections of this user|
 |Collection	          |/api/users/{user}/collections/{collection}/|Representation of a collection of recipes by a user|
-|Recipe			      |/api/users/{user}/collections/{collection}/{recipe}/      |Representation of a recipe in collection|
+|Recipe			      |/api/users/{user}/collections/{collection}/{recipeid}/      |Representation of a recipe in collection|
 |AllCategories		  |/api/categories/     |List of all categories|
 |Category			  |/api/categories/{category}/      |Representation of a category|
 |AllEthnicities 	  |/api/ethnicities/    |List of all ethnicities|
@@ -254,7 +254,7 @@ You can get a maximum of 13.5 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
+<a href="https://foodpoint.docs.apiary.io/#reference">Foodpoint API documentation in apiary.io</a>
 
 
 ## REST conformance
@@ -304,8 +304,11 @@ You can get a maximum of 8 points in this section:
 
 
 :pencil2: *Write here your text*
-
-
+**Addressability** : Interesting aspects of this API (i.e. recipes, collections) are exposed as resources. Every resource of this API can be addressed with a unique resource identifier (URI).  
+**Uniform interface** : Each HTTP request methods always mean the same regardless of resource type within this API. GET always get the resource's representation. POST always add a new resource to collection. PUT always edit (or precisely, replace with a new one) resource. DELETE always delete the resource representation.  
+**Statelessness**: No application state is stored on the server by the API and each request is handled in isolation. Previous actions or application state does not affect the handling of requests sent to this API.   
+**Connectedness**: Every resource in this API contains link-relations to or from some other resource. No resource is completely isolated.  
+Protocol semantics are provided by the profile of each resource, which can be looked up from documentation.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
