@@ -254,6 +254,7 @@ You can get a maximum of 13.5 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+
 <a href="https://foodpoint.docs.apiary.io/#reference">Foodpoint API documentation in apiary.io</a>
 
 
@@ -303,18 +304,23 @@ You can get a maximum of 8 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*  
+
 **Addressability** : Interesting aspects of this API (i.e. recipes, collections) are exposed as resources. Every resource of this API can be addressed with a unique resource identifier (URI).  
+
 **Uniform interface** : Each HTTP request methods always mean the same regardless of resource type within this API. GET always get the resource's representation. POST always add a new resource to collection. PUT always edit (or precisely, replace with a new one) resource. DELETE always delete the resource representation.  
+
 **Statelessness**: No application state is stored on the server by the API and each request is handled in isolation. Previous actions or application state does not affect the handling of requests sent to this API.   
+
 **Connectedness**: Every resource in this API contains link-relations to or from some other resource. No resource is completely isolated.  
+
 Protocol semantics are provided by the profile of each resource, which can be looked up from documentation.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
+|API Documentation|Sirapop|hours <15|
+|API design, diagram|Laiq|hours <8|
+|API design, REST principles|Clement|hours <8|
 ||||
 ||||
