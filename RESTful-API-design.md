@@ -304,6 +304,7 @@ You can get a maximum of 8 points in this section:
 
 
 :pencil2: *Write here your text*
+
 **Addressability** : Interesting aspects of this API (i.e. recipes, collections) are exposed as resources. Every resource of this API can be addressed with a unique resource identifier (URI).  
 **Uniform interface** : Each HTTP request methods always mean the same regardless of resource type within this API. GET always get the resource's representation. POST always add a new resource to collection. PUT always edit (or precisely, replace with a new one) resource. DELETE always delete the resource representation.  
 **Statelessness**: No application state is stored on the server by the API and each request is handled in isolation. Previous actions or application state does not affect the handling of requests sent to this API.   
