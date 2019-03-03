@@ -254,6 +254,7 @@ You can get a maximum of 13.5 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+
 <a href="https://foodpoint.docs.apiary.io/#reference">Foodpoint API documentation in apiary.io</a>
 
 
