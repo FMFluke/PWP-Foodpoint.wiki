@@ -137,6 +137,7 @@ You can get a maximum of 3 points after completing this section.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int|integer values, can not be null|this is primary key for Collection table|unique primary key,auto-increment|primary key and foreign key in RecipeCollection table|
 |name|string|string value with maximum characters 40, can not be null|name of collection|||
+|description|string|string value with maximum characters 100, can be null|description of collection|||
 |userId|int|int value, can not be null|represent user that owns this collection||foreign key from User table, set to Null when user is deleted|
 
 **RecipeCollection**
@@ -154,6 +155,7 @@ You can get a maximum of 3 points after completing this section.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int|integer values, can not be null|primary key for this table|unique primary key|foreign key in Recipe table|
 |name|string|string value with maximum characters 40, can not be null|name of category|||  
+|description|string|string value with maximum characters 100, can be null|description of Category|||
 
 **Ethnicity**
 
@@ -162,7 +164,7 @@ You can get a maximum of 3 points after completing this section.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int|integer values, can not be null|primary key for this table|unique primary key|foreign key in Recipe table|
 |name|string|string value with maximum characters 40, can not be null|name of ethnicity|||
-
+|description|string|string value with maximum characters 100, can be null|description of category|||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
