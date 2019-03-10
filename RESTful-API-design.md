@@ -315,8 +315,8 @@ Protocol semantics are provided by the profile of each resource, which can be lo
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
+|API design & documentation decisions|Group Work|hours>30|
+|Resources and relations|Sirapop|hours<8|
+|State Diagram|Laiq|hours<6|
+|REST conformance|Clement|hours<6|
 ||||
