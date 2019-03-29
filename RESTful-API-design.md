@@ -118,8 +118,8 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name      |      Resource url                 | Resource description   |
 |:------------------: |:---------------------------------:|:----------------------:|
 |AllUsers			  |/api/users/                        |List of all users       |
-|User			      |/api/users/{user}                  |Representation of a user|
-|CollectionsByUser    |/api/users/{user}/collections      |List of collections of this user|
+|User			      |/api/users/{user}/                  |Representation of a user|
+|CollectionsByUser    |/api/users/{user}/collections/      |List of collections of this user|
 |Collection	          |/api/users/{user}/collections/{collection}/|Representation of a collection of recipes by a user|
 |Recipe			      |/api/users/{user}/collections/{collection}/{recipeid}/      |Representation of a recipe in collection|
 |AllCategories		  |/api/categories/     |List of all categories|
