@@ -77,6 +77,18 @@ A list of all implemented resources. Consider that not all resources that you ha
 :pencil2: *Write here your text*
 
 
+|  Resource name      |      Resource url                 | Supported Requests   |
+|:------------------: |:---------------------------------:|:----------------------:|
+|AllUsers			  |/api/users/                        |GET & POST|
+|User			      |/api/users/{user}/                  |GET,PUT & DELETE|
+|CollectionsByUser    |/api/users/{user}/collections/      |GET & POST|
+|Collection	          |/api/users/{user}/collections/{collection}/|GET,PUT,POST & DELETE|
+|Recipe			      |/api/users/{user}/collections/{collection}/{recipeid}/      |GET,PUT & DELETE|
+|AllCategories		  |/api/categories/     |GET & POST|
+|Category			  |/api/categories/{category}/      |GET & PUT|
+|AllEthnicities 	  |/api/ethnicities/    |GET & POST|
+|Ethnicity   	 	  |/api/ethnicities/{ethnicity}/    |GET & PUT|
+
 
 ## Resources implementation
 <details>
