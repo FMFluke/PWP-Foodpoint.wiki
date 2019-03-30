@@ -212,8 +212,6 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Resource Implementation|Laiq|hours>20|
+|Testing and Project setup |Sirapop & Clement|hours>40|
+||||
