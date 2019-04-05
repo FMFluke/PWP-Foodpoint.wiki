@@ -87,6 +87,18 @@ A list of all implemented resources. Consider that not all resources that you ha
 |AllEthnicities|Get a list of all ethnicities available|||Add a new ethnicity||  
 |Ethnicity|Get description of an ethnicity|Edit information of ethnicity||||  
 
+|  Resource name      |      Resource url                 | Supported Requests   |
+|:------------------: |:---------------------------------:|:----------------------:|
+|AllUsers			  |/api/users/                        |GET & POST|
+|User			      |/api/users/{user}/                  |GET,PUT & DELETE|
+|CollectionsByUser    |/api/users/{user}/collections/      |GET & POST|
+|Collection	          |/api/users/{user}/collections/{collection}/|GET,PUT,POST & DELETE|
+|Recipe			      |/api/users/{user}/collections/{collection}/{recipeid}/      |GET,PUT & DELETE|
+|AllCategories		  |/api/categories/     |GET & POST|
+|Category			  |/api/categories/{category}/      |GET & PUT|
+|AllEthnicities 	  |/api/ethnicities/    |GET & POST|
+|Ethnicity   	 	  |/api/ethnicities/{ethnicity}/    |GET & PUT|
+
 
 ## Resources implementation
 <details>
@@ -210,8 +222,6 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
+|Resource Implementation|Laiq|hours>20|
+|Testing and Project setup |Sirapop & Clement|hours>40|
 ||||
