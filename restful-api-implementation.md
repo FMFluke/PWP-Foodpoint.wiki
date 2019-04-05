@@ -75,7 +75,17 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
-
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|AllUsers|Get a list of all users in system|||Add a new user into system||
+|User|Get information of a user|Edit information of a user|||Delete this user|  
+|CollectionsByUser|Get list of collections by a user|||Add a new collection by this user||  
+|Collection|Get information of a collection, which contain a list of recipes|Edit collection's information||Add new recipe into collection|Delete this collection|
+|Recipe|Get information of a recipe|Edit information of this recipe|||Delete this recipe from parent collection|  
+|AllCategories|Get a list of all categories available|||Add a new category||  
+|Category|Get description of a category|Edit information of category||||  
+|AllEthnicities|Get a list of all ethnicities available|||Add a new ethnicity||  
+|Ethnicity|Get description of an ethnicity|Edit information of ethnicity||||  
 
 
 ## Resources implementation
@@ -200,8 +210,8 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
