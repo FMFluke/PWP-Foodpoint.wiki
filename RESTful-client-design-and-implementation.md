@@ -122,8 +122,22 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
+|  Use Case     |      Resource url                 | Description   |
+|:------------------: |:---------------------------------:|:----------------------:|
+|Login/Register			  |/api/users/                        |Resource  is used to create new and for user authentication while      |
+|Update User account			      |/api/users/{user}/                  |Resource is used for updating user data.|
+|CollectionsByUser    |/api/users/{user}/collections/      |List of collections of this user|
+|Collection	          |/api/users/{user}/collections/{collection}/|Representation of a collection of recipes by a user|
+|Recipe			      |/api/users/{user}/collections/{collection}/{recipeid}/      |Representation of a recipe in collection|
+|AllCategories		  |/api/categories/     |List of all categories|
+|Category			  |/api/categories/{category}/      |Representation of a category|
+|AllEthnicities 	  |/api/ethnicities/    |List of all ethnicities|
+|Ethnicity   	 	  |/api/ethnicities/{ethnicity}/    |Representation of an ethnicity|
+
+:pencil2: *Draw here your use case diagram*
 
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/use_case_diagram.png"></img>
+
 
 ## Client design
 ### GUI layout
