@@ -79,6 +79,7 @@ You can get a maximum of 1.0 points in this section:
 
 ### Functional requirements
 
+Barebone is a client of our API, which is basically a blog which provides food stuff to their users, they have two types user one is author of recipes and  second one is normal user to view recipes,they are using our API for authors to create collection and add recipe to particular collection with ethnicity and category. They can update and delete collection and recipe as well,as provided by RESTful API.
 ---
 <details>
 <summary>
