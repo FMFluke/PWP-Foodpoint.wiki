@@ -124,15 +124,16 @@ You can get a maximum of 2.0 points in this section:
 
 |  Use Case     |      Resource url                 | Description   |
 |:------------------: |:---------------------------------:|:----------------------:|
-|Login/Register			  |/api/users/                        |Resource  is used to create new and for user authentication while      |
-|Update User account			      |/api/users/{user}/                  |Resource is used for updating user data.|
-|CollectionsByUser    |/api/users/{user}/collections/      |List of collections of this user|
-|Collection	          |/api/users/{user}/collections/{collection}/|Representation of a collection of recipes by a user|
-|Recipe			      |/api/users/{user}/collections/{collection}/{recipeid}/      |Representation of a recipe in collection|
-|AllCategories		  |/api/categories/     |List of all categories|
-|Category			  |/api/categories/{category}/      |Representation of a category|
-|AllEthnicities 	  |/api/ethnicities/    |List of all ethnicities|
-|Ethnicity   	 	  |/api/ethnicities/{ethnicity}/    |Representation of an ethnicity|
+|Login/Register	|/api/users/ |Resource  is used to create new user and for user authentication as well.|
+|Update User account|/api/users/{user}/   |Resource is used for updating user data.|
+|Add collection    |/api/users/{user}/collections/      |Add new collection to List of collections by this user|
+|Update or Delete Collection|/api/users/{user}/collections/{collection}/|Update or Delete collection of user|
+|Add Recipe|/api/users/{user}/collections/{collection}/     |Add new recipe in user collection|
+|Update or Delete Recipe|/api/users/{user}/collections/{collection}/{recipeid}/      |Update or delete recipe in collection of user|
+|Add category|/api/categories/     |add new category to all categories|
+|Update Category|/api/categories/{category}/      |used for updating category|
+|Add ethnicity |/api/ethnicities/    |add new ethnicity to ethnicities|
+|Update Ethnicity   |/api/ethnicities/{ethnicity}/    |Used for updating an ethnicity|
 
 :pencil2: *Draw here your use case diagram*
 
