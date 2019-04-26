@@ -313,8 +313,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Client Implementation|Sirapop|hours>10| 
+|GUI Layout,Screen Flow && Client app CSS|Laiq|hours>10| 
+|Client Concept & Use Case|Clement|hours>8| 
 |||| 
 |||| 
