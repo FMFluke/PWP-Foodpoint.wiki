@@ -177,7 +177,18 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
-<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/add-recipe.png"></img>
+
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/add-recipe.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/category.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/collection.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/ethincity.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/list of categories.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/list of ethincities.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/signup.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/user-page.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/view recipe.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/view recipes.PNG"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/welcome.png"></img>
 
 ### Screen workflow
 
