@@ -178,15 +178,25 @@ You can get a maximum of 1.5 points in this section:
 :pencil2: *Add your diagrams here*
 
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/add-recipe.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/category.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/collection.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/ethincity.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/list of categories.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/list of ethincities.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/signup.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/user-page.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/view recipe.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/view recipes.png"></img>
+
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/welcome.png"></img>
 
 ### Screen workflow
