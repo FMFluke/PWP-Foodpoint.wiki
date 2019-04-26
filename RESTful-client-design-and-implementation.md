@@ -303,6 +303,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Screenshot (63).png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Screenshot (64).png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Screenshot (65).png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Screenshot (66).png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Screenshot (67).png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Screenshot (68).png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Screenshot (69).png"></img>
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
