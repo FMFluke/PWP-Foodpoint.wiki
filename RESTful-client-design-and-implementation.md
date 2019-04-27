@@ -80,7 +80,7 @@ You can get a maximum of 1.0 points in this section:
 
 :pencil2: *Write here your text* 
 
-Barebone is a client of our API, which is basically a blog which provides food stuff to their users, they have two types of users one is author of recipes and second one is normal user to view recipes,they are using our API for authors to create collection and add recipe to particular collection with ethnicity and category. They can update and delete collection and recipe as well,as provided by RESTful API.
+Recipebook is a client of our API, which is basically a blog which users can keep their recipes information and organized them into collections. The API is used to provide functionality to create and update user's profiles, create a collection, and add recipe into the collection. The client also can update collection or recipe's information, delete some collections or remove recipes. These functionalities are provided by making requests to the API.
 
 
 ### Functional requirements
