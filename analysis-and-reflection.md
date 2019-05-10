@@ -154,6 +154,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
+
 The most difficult part is when finding an idea of what API we will develop as well as the process of designing how it will look like, such as the attributes and the structure of resources. We need to balance between having a good all round functionalities while also not making the project become too big or too difficult to complete. The easiest part is to develop the code for API itself because what we learned in the exercises is helpful and can be applied easily and because we have a clear documentation of how the behaviors would be.
 
 
@@ -192,6 +193,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
 Overall the structure or the flow of the course is great and very helpful in working on the project. The concept of just-in-time learning is very effective and should be kept. The supports given online in Mattermost is also good. Sometimes the instruction in exercise is not clear, and since it uses automatic checker this can lead to many wrong answers because of misunderstanding (especially the short - one statement answers, it is sometimes unclear what to include and what not to in that statement).
 
 # Project management
@@ -232,8 +234,8 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|How to improve API|Muhammad Laiq|20 minutes| 
-|Reflection and Course feedback|Sirapop|30 minutes| 
+|How to improve API|Laiq|<1hour| 
+|Reflection and Course feedback|Sirapop|<1hour| 
 |||| 
 |||| 
 |||| 
