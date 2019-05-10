@@ -74,10 +74,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-Important update for Foodpoint API is to provide support for browsing recipe based on specific category and ethnicity, currently we only know category and ethnicity of recipe but can not search using their name, so adding resource for that functionality and ,also adding client side update to utilize that resource is one of the major future work.
-
 :pencil2: *Write here your text*
 
+Important update for Foodpoint API is to provide support for browsing recipe based on specific category and ethnicity, currently we only know category and ethnicity of recipe but can not search using their name, so adding resource for that functionality and ,also adding client side update to utilize that resource is one of the major future work.
 
 
 ## Lessons learnt
