@@ -116,7 +116,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
-
+We learned while doing the project that it is often difficult to know all the details that should be implement in API without at least an idea about how it is going to be used. It could be better to have at an idea of the client that will be developed to use this API, so that some decisions can be made at design time that will help the API function better. As it is we dropped some potential features from the client to make it simple, but also because it is not easy to implement without changing or adding something in API implementation. It becomes harder to make changes to API also at later stage since it will involve changes in many levels including documentation.
 
 ## Comments about the project
 
